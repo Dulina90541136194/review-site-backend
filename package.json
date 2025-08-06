@@ -35,7 +35,7 @@
     "npm": ">=6.0.0"
   },
   "strapi": {
-    "uuid": "52d542e7-1676-4088-a0ae-599322cab44f",
-    "installId": "073606555e41e72057a81494e335cff7a268a2ece9494f247e20353f9f3fa5a3"
+    "uuid": "271bfc03-8301-43f3-a69c-e72b6a9dc287",
+    "installId": "59170af529bf7746f72d453bfee6d9f562f830ee687b1f5fa85cf483dfc13fca"
   }
 }
